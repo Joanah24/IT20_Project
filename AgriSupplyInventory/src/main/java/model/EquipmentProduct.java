@@ -12,3 +12,7 @@ public class EquipmentProduct extends Product {
     
     public String getEquipmentType() { return equipmentType; }
     public void setEquipmentType(String equipmentType) { this.equipmentType = equipmentType; }
+    
+    public int getWarrantyMonths() { return warrantyMonths; }
+    public void setWarrantyMonths(int warrantyMonths) { this.warrantyMonths = warrantyMonths; }
+}
