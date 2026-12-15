@@ -12,3 +12,7 @@ public class Product {
         this.price = price;
         this.stockQuantity = stockQuantity;
     }
+    
+    public String getProductId() { return productId; }
+    public void setProductId(String productId) { this.productId = productId; }
+    
