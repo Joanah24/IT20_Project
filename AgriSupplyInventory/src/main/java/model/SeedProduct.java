@@ -1,0 +1,11 @@
+package model;
+
+public class SeedProduct extends Product {
+    private String cropType;
+    private double germinationRate; 
+
+    public SeedProduct(String productId, String name, double price, int stockQuantity, String cropType, double germinationRate) {
+        super(productId, name, price, stockQuantity);
+        this.cropType = cropType;
+        this.germinationRate = germinationRate;
+    }
