@@ -12,3 +12,7 @@ public class SeedProduct extends Product {
     
     public String getCropType() { return cropType; }
     public void setCropType(String cropType) { this.cropType = cropType; }
+    
+    public double getGerminationRate() { return germinationRate; }
+    public void setGerminationRate(double germinationRate) { this.germinationRate = germinationRate; }
+}
