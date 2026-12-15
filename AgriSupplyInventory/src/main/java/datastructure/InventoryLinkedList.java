@@ -52,6 +52,27 @@ public class InventoryLinkedList {
         }
         return false; 
     }
+     
+      public Product[] getAllProductsArray() {
+        Product[] productArray = new Product[size];
+        InventoryNode current = head;
+        int index = 0;
+        
+        while (current != null) {
+            productArray[index++] = current.product;
+            current = current.next;
+        }
+        
+        return productArray;
+    }
 
     
+    public boolean isEmpty() {
+        return head == null;
+    }
+
+    
+    public int size() {
+        return size;
+    }    
 }
