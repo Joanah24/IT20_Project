@@ -25,5 +25,8 @@ public class Product {
     public int getStockQuantity() { return stockQuantity; }
     public void setStockQuantity(int stockQuantity) { this.stockQuantity = stockQuantity; }
     
+    public String getCategoryDetails() {
+        return "General Product";
+    }
 }
     
