@@ -15,4 +15,9 @@ public class EquipmentProduct extends Product {
     
     public int getWarrantyMonths() { return warrantyMonths; }
     public void setWarrantyMonths(int warrantyMonths) { this.warrantyMonths = warrantyMonths; }
+    
+      @Override
+    public String getCategoryDetails() {
+        return "Equipment [Type: " + equipmentType + ", Warranty: " + warrantyMonths + " mos]";
+    }
 }
