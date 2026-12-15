@@ -9,3 +9,6 @@ public class SeedProduct extends Product {
         this.cropType = cropType;
         this.germinationRate = germinationRate;
     }
+    
+    public String getCropType() { return cropType; }
+    public void setCropType(String cropType) { this.cropType = cropType; }
