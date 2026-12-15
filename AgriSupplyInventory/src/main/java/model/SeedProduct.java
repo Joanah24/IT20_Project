@@ -15,4 +15,9 @@ public class SeedProduct extends Product {
     
     public double getGerminationRate() { return germinationRate; }
     public void setGerminationRate(double germinationRate) { this.germinationRate = germinationRate; }
+    
+     @Override
+    public String getCategoryDetails() {
+        return "Seed [Crop: " + cropType + ", Germination: " + germinationRate + "%]";
+    }
 }
